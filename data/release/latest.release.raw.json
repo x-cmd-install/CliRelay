@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 23544802,
       "digest": "sha256:ea77e23229789dab5086a7916ac5a4ec35fdd1aa93b3f4f539418895e6bbd8eb",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-11-19T15:56:43Z",
       "updated_at": "2026-11-19T15:56:45Z",
       "browser_download_url": "https://github.com/kittors/CliRelay/releases/download/v0.6.5/CliRelay_0.6.5_darwin_amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 22814518,
       "digest": "sha256:148a45fcc6d16bf6c4d8f2d797fcb56742dbd0a9ca9a7c4da9ecc7e0db860fd1",
-      "download_count": 33,
+      "download_count": 34,
       "created_at": "2026-11-19T15:56:41Z",
       "updated_at": "2026-11-19T15:56:43Z",
       "browser_download_url": "https://github.com/kittors/CliRelay/releases/download/v0.6.5/CliRelay_0.6.5_linux_amd64.tar.gz"
