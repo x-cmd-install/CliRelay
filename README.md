@@ -37,22 +37,22 @@ Total: **587,355** lines of code across **3085** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,083 · **Forks**: 141 · **Open issues**: 139 · **Contributors**: 112
+- **Stars**: 1,084 · **Forks**: 142 · **Open issues**: 140 · **Contributors**: 112
 
 ## Totals (cumulative)
 
-- **Releases**: 62 · **Merged PRs**: 1133 · **Open PRs**: 11 · **Closed issues**: 126 · **Open issues**: 13 · **Commits**: 4356
+- **Releases**: 62 · **Merged PRs**: 1133 · **Open PRs**: 12 · **Closed issues**: 126 · **Open issues**: 14 · **Commits**: 4356
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 3 | 50 | 7 | 0 | 9 | 26 |
-| last60d | 2026-10-17 | 7 | 164 | 11 | 4 | 10 | 233 |
-| 90d | 2026-09-17 | 14 | 262 | 11 | 17 | 13 | 381 |
-| last180d | 2026-06-19 | 46 | 767 | 11 | 51 | 13 | 888 |
-| 360d | 2025-12-21 | 62 | 1133 | 11 | 126 | 13 | 1943 |
-| last720d | 2024-12-26 | 62 | 1133 | 11 | 126 | 13 | 4356 |
+| 30d | 2026-11-17 | 3 | 43 | 8 | 0 | 10 | 26 |
+| last60d | 2026-10-18 | 7 | 164 | 12 | 4 | 11 | 233 |
+| 90d | 2026-09-18 | 14 | 262 | 12 | 16 | 14 | 381 |
+| last180d | 2026-06-20 | 46 | 763 | 12 | 51 | 14 | 888 |
+| 360d | 2025-12-22 | 62 | 1133 | 12 | 126 | 14 | 1943 |
+| last720d | 2024-12-27 | 62 | 1133 | 12 | 126 | 14 | 4356 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for CliRelay lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T13:42:29Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:46:33Z._
