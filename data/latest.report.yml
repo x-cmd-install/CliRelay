@@ -2,98 +2,98 @@ about:
   description: "Self-hosted AI gateway for coding CLIs — one OpenAI/Claude/Gemini/Codex-compatible endpoint, with a multi-tenant web console, request logs, and spend quotas."
   license: MIT
   homepage: 
-  head: 65ee050
+  head: aff5245
   archived: false
-  latestVersion: "v0.7.2"
-  latestRelease: "v0.7.2"
+  latestVersion: "v0.7.4"
+  latestRelease: "v0.7.4"
   latestPrerelease: ""
-  collectedAt: 2026-12-25T06:38:47Z
+  collectedAt: 2026-12-26T06:22:07Z
 timeline:
   created: 2026-02-27
-  lastCommit: 2026-12-24
-  lastVersion: 2026-12-24
-  lastRelease: 2026-12-24
+  lastCommit: 2026-12-25
+  lastVersion: 2026-12-25
+  lastRelease: 2026-12-25
   lastPrerelease: 
 popularity:
   star: 1087
   watcher: 4
-  fork: 142
-  release: 64
+  fork: 143
+  release: 66
   contributor: 116
-  pullRequest: 1239
-  issue: 142
+  pullRequest: 1246
+  issue: 143
 language:
-  Go: 22424801
+  Go: 22333193
   Shell: 185804
   Python: 82908
   Dockerfile: 6467
   PowerShell: 2000
-totalBytes: 22701980
+totalBytes: 22610372
 recent:
   last30d:
-    since: 2026-11-25
-    release: 3
-    mergedPR: 33
+    since: 2026-11-26
+    release: 5
+    mergedPR: 39
     openPR: 2
     closedIssue: 8
-    openIssue: 0
-    commit: 78
+    openIssue: 1
+    commit: 80
   last60d:
-    since: 2026-10-26
-    release: 9
-    mergedPR: 173
+    since: 2026-10-27
+    release: 11
+    mergedPR: 179
     openPR: 2
     closedIssue: 13
-    openIssue: 0
-    commit: 295
+    openIssue: 1
+    commit: 297
   last90d:
-    since: 2026-09-26
-    release: 13
-    mergedPR: 230
+    since: 2026-09-27
+    release: 15
+    mergedPR: 237
     openPR: 2
     closedIssue: 25
-    openIssue: 0
-    commit: 351
+    openIssue: 1
+    commit: 353
   last180d:
-    since: 2026-06-28
-    release: 46
-    mergedPR: 770
+    since: 2026-06-29
+    release: 48
+    mergedPR: 777
     openPR: 2
-    closedIssue: 61
-    openIssue: 1
-    commit: 952
+    closedIssue: 60
+    openIssue: 2
+    commit: 954
   last360d:
-    since: 2025-12-30
-    release: 64
-    mergedPR: 1152
+    since: 2025-12-31
+    release: 66
+    mergedPR: 1159
     openPR: 2
     closedIssue: 141
-    openIssue: 1
-    commit: 1950
+    openIssue: 2
+    commit: 1952
   last720d:
-    since: 2025-01-04
-    release: 64
-    mergedPR: 1152
+    since: 2025-01-05
+    release: 66
+    mergedPR: 1159
     openPR: 2
     closedIssue: 141
-    openIssue: 1
-    commit: 4450
+    openIssue: 2
+    commit: 4459
 total:
-  release: 64
-  mergedPR: 1152
+  release: 66
+  mergedPR: 1159
   openPR: 2
   closedIssue: 141
-  openIssue: 1
-  commit: 4450
+  openIssue: 2
+  commit: 4459
 ---
 path: /home/runner/.x-repo/github.com/kittors/CliRelay
-collectedAt: 2026-12-25T06:38:53Z
+collectedAt: 2026-12-26T06:22:15Z
 loc:
   Go:
-    code: 599711
-    comments: 66053
-    blanks: 62161
-    files: 3077
+    code: 594186
+    comments: 65332
+    blanks: 61414
+    files: 3060
   Sh:
     code: 3572
     comments: 755
@@ -111,7 +111,7 @@ loc:
     files: 30
   Yaml:
     code: 310
-    comments: 691
+    comments: 701
     blanks: 83
     files: 6
   Bash:
@@ -136,8 +136,8 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 1432
-    blanks: 455
+    comments: 1428
+    blanks: 453
     files: 9
   Text:
     code: 0
@@ -145,11 +145,11 @@ loc:
     blanks: 1
     files: 2
 total:
-  code: 607325
-  comments: 74136
-  blanks: 63397
-  files: 3156
+  code: 601800
+  comments: 73421
+  blanks: 62648
+  files: 3139
 ---
 
 ---
-{"id":496376215,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDORZ9jAc4dlhmX","tag_name":"v0.7.2","target_commitish":"main","name":"v0.7.2 - Requests Keep Their Content Across Formats, Correct Claude Token Counts, and a Codex Model Catalog","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-24T16:44:53Z","updated_at":"2026-12-24T16:51:03Z","published_at":"2026-12-24T16:50:36Z","assets":[{"id":935646374,"node_id":"RA_kwDORZ9jAc43xNSm","name":"checksums.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":600,"digest":"sha256:1d1a4f1e2d0aef850d6593d7a12d1b0b348d26046f1eb8263f008e920ccf3491","download_count":6,"created_at":"2026-12-24T16:50:21Z","updated_at":"2026-12-24T16:50:21Z"},{"id":935645951,"node_id":"RA_kwDORZ9jAc43xNL_","name":"CliRelay_0.7.2_darwin_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":24994472,"digest":"sha256:0ff1b690bb8c23ef3bcfdafd6f57d2a54f92dc3a768401d1c29837caf42fb6f8","download_count":3,"created_at":"2026-12-24T16:50:15Z","updated_at":"2026-12-24T16:50:17Z"},{"id":935645955,"node_id":"RA_kwDORZ9jAc43xNMD","name":"CliRelay_0.7.2_darwin_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":23324745,"digest":"sha256:93da135dbe831b111be79d9f015ea8c906f302f6ee33bbabceb6176f1d06cd1a","download_count":2,"created_at":"2026-12-24T16:50:15Z","updated_at":"2026-12-24T16:50:31Z"},{"id":935645950,"node_id":"RA_kwDORZ9jAc43xNL-","name":"CliRelay_0.7.2_linux_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":24233174,"digest":"sha256:5f9d920152ec34dac09e6e2e1dfb3ac92b6772d54bd7327d7da7c07f66b88f72","download_count":5,"created_at":"2026-12-24T16:50:15Z","updated_at":"2026-12-24T16:50:31Z"},{"id":935646138,"node_id":"RA_kwDORZ9jAc43xNO6","name":"CliRelay_0.7.2_linux_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":22044713,"digest":"sha256:4ed79326c7dd53d661db1e16e37d47c9bbc5a7245129fa6f88dc905b0fb95132","download_count":2,"created_at":"2026-12-24T16:50:17Z","updated_at":"2026-12-24T16:50:35Z"},{"id":935646218,"node_id":"RA_kwDORZ9jAc43xNQK","name":"CliRelay_0.7.2_windows_amd64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":24742428,"digest":"sha256:5d56d3b5748ddf649406af5d196db3c6a79bc16520765e8af3014310f79a1af2","download_count":3,"created_at":"2026-12-24T16:50:18Z","updated_at":"2026-12-24T16:50:20Z"},{"id":935645954,"node_id":"RA_kwDORZ9jAc43xNMC","name":"CliRelay_0.7.2_windows_arm64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":22183574,"digest":"sha256:25876a49535adb38b1552e004d75f605ca74868a698879be8a04166055bb7bdb","download_count":2,"created_at":"2026-12-24T16:50:15Z","updated_at":"2026-12-24T16:50:18Z"}],"body":"# v0.7.2 - Requests Keep Their Content Across Formats, Correct Claude Token Counts, and a Codex Model Catalog\n\n> 12 pull requests since v0.7.1, seven of them from the community. This is a backend release and works with **codeProxy v0.8.0** and later; the new portal and channel settings need **codeProxy v0.8.2**.\n\n## Highlights\n\n### 1. Nothing Gets Lost Between Formats\n* System prompts survive. Claude requests forwarded to Codex, Gemini or Antigravity keep a plain-string `system`, and an inline `system` message no longer causes a `400` (#1327, #1344).\n* Images, PDFs, text files and audio are converted for the target format. A part the target cannot take now fails with a `400` that names the part, instead of disappearing or being sent empty (#1043).\n* `tool_choice: \"none\"`, `allowed_tools`, `parallel_tool_calls` and `strict` are kept when a request changes format (#1042).\n* A single stop sequence is always sent as a list, which GLM requires (#1290).\n\n### 2. Claude Token Counts and Caching\n* `total_tokens` for Claude now includes cache reads and writes, as it already did for other vendors. Cost was correct before and does not change (#1348). See the upgrade notes if you use token quotas.\n* Requests that use 1-hour cache breakpoints no longer fail with `ttl='1h' … must not come after a ttl='5m' block` (#1350).\n* The default Claude Code fingerprint is now `2.1.332`, and `claude-fable-5-2` works with it (#1378).\n\n### 3. Codex\n* New endpoint `GET /v1/codex/model-catalog`: point Codex's `model_catalog_url` at it, and Codex shows the models your key can use, including Fast tiers, and keeps the list current (#1320). [Setup guide](https://github.com/kittors/CliRelay/blob/main/docs/codex-model-catalog_CN.md)\n* Image generation accepts the `size: \"auto\"` that Codex Desktop sends (#1370).\n* When a stream fails, clients now get `response.failed` first, with the upstream's wait time, so they stop cleanly and retry at the right moment. An upstream that ends with `response.done` is handled too (#1342, #1341).\n* An overloaded account now rests for at most one minute (#1342).\n* Virtual models send the selected real model name to a Responses upstream (#1377).\n\n### 4. Steadier Upstreams\n* An upstream stream that sends nothing for 10 minutes is now closed and reported, or retried on another account if nothing was sent yet. Before, it hung until the client gave up (#1089).\n* Antigravity uses the regular endpoint first, and a sandbox lockdown `403` no longer takes the account out of service (#1366).\n\n### 5. Management and Portal\n* Restarting no longer destroys the secret of an API key you had only paused (#1089).\n* The user portal can show how a request was retried: vendor, attempt, outcome and reason (#1328).\n* `/v1/models` includes the context and output limits set in your model configs (#1373).\n* `CLIRELAY_API_CALL_ALLOW` lets the management `api-call` reach internal services you list, such as Ollama or vLLM. It is empty by default (#1364).\n* Releasing a frozen account can no longer be undone by a late result (#1298).\n\n### 6. Faster Starts with a Remote Database\n* The model-config step at startup takes 19 database statements instead of about 1300 in our test setup. With a slow link to the database, that step alone could take over a minute (#1387).\n\nThanks to @Android-Login-Analysis, @spock-wen, @GosbyQin, @cppbear, @HamidMolareza, @antoine97419, @wJiaaa, @qq77858, @nullkpi, @veasio and @Transparent0 for the reports.\n\n## Detailed Changes\n\n### Backend CliRelay\n- **fix**: issue sweep across translators, streaming, Claude, Codex and Antigravity (#1388)\n- **perf(modelconfig)**: batch the startup seed and repair queries (#1387)\n- **feat**: Codex model catalog, portal retry steps, `api-call` allow-list, and paused keys that survive a restart (#1386)\n- **fix**: include Claude cache tokens in `total_tokens` (#1380) by @adsufng\n- **fix(responses)**: send the selected backing model for virtual models (#1377) by @mlaccetti\n- **fix(models)**: publish `context_length` and `max_completion_tokens` in `/v1/models` (#1374) by @antoine97419\n- **fix(claude)**: keep the 1-hour cache TTL order with an identity fingerprint (#1351) by @HamidMolareza\n- **fix(translator)**: map inline Claude system messages for Codex (#1345) by @aloneangel45\n- **fix(codex,xai)**: terminal failure events, overload handling, and Grok reasoning replay (#1342) by @zuohuadong\n- **fix(codex)**: accept `response.done` as the terminal event (#1341) by @zuohuadong\n- **fix(claude)**: keep system instructions during fingerprint deduplication (#1299)\n- **fix(accessfreeze)**: stop stale results from undoing releases (#1298)\n\n## Upgrade Notes\n\n* **Token quotas on Claude**: `total_tokens` now counts cached tokens, so an API key with a token quota uses it up faster on Claude models. Cost and cost quotas do not change. Requests logged before the upgrade keep their old totals.\n* **Public usage log API**: `GET /v0/management/public/usage/logs` no longer returns channel names, because a channel name can contain an account e-mail. `channel_name` is empty and the `channels` filter is ignored. The management endpoint is unchanged.\n* **Stream idle limit**: to change it, set `idle-timeout-seconds` under `streaming`; `0` turns it off. Heartbeats from the upstream count as activity.\n* **Unsupported attachments** now return `400` instead of being dropped silently.\n* API key secrets already rewritten by an older version cannot be restored. Create a new key in that case.\n* No database steps are needed.\n* Six-platform binaries and the multi-arch image `ghcr.io/kittors/clirelay:v0.7.2` are published with this release.\n\n<details>\n<summary>中文说明（点击展开）</summary>\n\n# v0.7.2 - 跨格式转发不丢内容、Claude token 统计正确、Codex 模型目录\n\n> 自 v0.7.1 以来共 12 个 PR，其中 7 个来自社区贡献。这是后端版本，可搭配 **codeProxy v0.8.0** 及以上使用；门户和渠道的新设置需要 **codeProxy v0.8.2**。\n\n## 核心更新\n\n### 1. 跨格式转发不再丢内容\n* 系统提示词不会丢：Claude 请求转给 Codex、Gemini 或 Antigravity 时，字符串写法的 `system` 会保留，夹在对话里的 `system` 消息也不再报 `400`（#1327、#1344）。\n* 图片、PDF、文本文件和音频会按目标格式转换。目标格式收不了的内容，会返回 `400` 并指明是哪一段，不再悄悄丢掉或发出空内容（#1043）。\n* `tool_choice: \"none\"`、`allowed_tools`、`parallel_tool_calls` 和 `strict` 在换格式后都会保留（#1042）。\n* 只有一个停止词时也按列表发送，GLM 要求这种写法（#1290）。\n\n### 2. Claude 的 token 统计与缓存\n* Claude 的 `total_tokens` 现在包含缓存读写，与其他厂商一致。费用原来就是对的，没有变化（#1348）。按 token 设配额的，请看升级说明。\n* 使用 1 小时缓存断点的请求，不再报 `ttl='1h' … must not come after a ttl='5m' block`（#1350）。\n* 默认的 Claude Code 指纹升到 `2.1.332`，可以使用 `claude-fable-5-2`（#1378）。\n\n### 3. Codex\n* 新增 `GET /v1/codex/model-catalog`：把 Codex 的 `model_catalog_url` 指向它，Codex 就会显示这个 Key 能用的模型和 Fast 档位，并自动更新（#1320）。[设置方法](https://github.com/kittors/CliRelay/blob/main/docs/codex-model-catalog_CN.md)\n* 生图支持 Codex Desktop 默认发送的 `size: \"auto\"`（#1370）。\n* 流式请求失败时，客户端会先收到 `response.failed`，并带上上游要求的等待时间，能正常结束并按时重试。上游用 `response.done` 收尾的情况也能识别（#1342、#1341）。\n* 上游过载时，账号最多休息 1 分钟（#1342）。\n* 虚拟模型走 Responses 时，发给上游的是实际选中的模型名（#1377）。\n\n### 4. 上游更稳\n* 上游的流超过 10 分钟没有任何数据，会主动断开并报错；还没输出内容时会换账号重试。以前会一直挂到客户端放弃（#1089）。\n* Antigravity 优先使用正式端点；沙箱锁定返回的 `403` 不再导致账号停用（#1366）。\n\n### 5. 管理端与门户\n* 只是暂停的 API Key，重启后不会再被清掉（#1089）。\n* 用户门户可以查看一次请求的重试过程：厂商、第几次、结果和原因（#1328）。\n* `/v1/models` 会带上你在模型配置里填写的上下文和输出上限（#1373）。\n* 新增环境变量 `CLIRELAY_API_CALL_ALLOW`，让管理端的 `api-call` 可以访问你列出的内网服务，例如 Ollama、vLLM。默认为空（#1364）。\n* 解冻账号后，迟到的旧结果不会再把它冻回去（#1298）。\n\n### 6. 远程数据库启动更快\n* 启动时的模型配置步骤，在我们的测试环境里从约 1300 条数据库语句降到 19 条。数据库线路慢时，光这一步就可能超过一分钟（#1387）。\n\n## 升级说明\n\n* **Claude 的 token 配额**：`total_tokens` 现在计入缓存，按 token 设配额的 Key 用 Claude 时会消耗得更快。费用和按费用设的配额不变。升级前的请求记录保持原来的数字。\n* **公开的用量日志接口**：`GET /v0/management/public/usage/logs` 不再返回渠道名，因为渠道名可能包含账号邮箱。`channel_name` 为空，`channels` 筛选不生效。管理端接口不变。\n* **流空闲上限**：在 `streaming` 下设置 `idle-timeout-seconds` 可以修改，`0` 表示关闭。上游的心跳也算有数据。\n* **不支持的附件**现在返回 `400`，不再悄悄丢掉。\n* 已经被旧版本改写的 Key 无法恢复，需要新建。\n* 不需要任何数据库操作。\n* 随版本发布六个平台的二进制，以及多架构镜像 `ghcr.io/kittors/clirelay:v0.7.2`。\n\n</details>\n","mentions_count":15}
+{"id":497132849,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDORZ9jAc4doaUx","tag_name":"v0.7.4","target_commitish":"main","name":"v0.7.4 - Text-Only Virtual Model Members","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-25T08:55:38Z","updated_at":"2026-12-25T09:01:34Z","published_at":"2026-12-25T09:01:04Z","assets":[{"id":939616266,"node_id":"RA_kwDORZ9jAc44AWgK","name":"checksums.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":600,"digest":"sha256:c4fc443cdf2bf7679952ec0932f71f81f5bd331f9cfd27bed3d15f0e13d4a2b9","download_count":5,"created_at":"2026-12-25T09:00:50Z","updated_at":"2026-12-25T09:00:51Z"},{"id":939616060,"node_id":"RA_kwDORZ9jAc44AWc8","name":"CliRelay_0.7.4_darwin_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":24968984,"digest":"sha256:c8d237c338bd7b7fa3808155b5141902d745d263fc90fb27df4d1192afe943a0","download_count":1,"created_at":"2026-12-25T09:00:48Z","updated_at":"2026-12-25T09:00:50Z"},{"id":939616051,"node_id":"RA_kwDORZ9jAc44AWcz","name":"CliRelay_0.7.4_darwin_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":23311655,"digest":"sha256:f633717bf424c4b1696b10b87fcbb1c3d257f7f6dd85876153bb10478d6a0554","download_count":2,"created_at":"2026-12-25T09:00:48Z","updated_at":"2026-12-25T09:00:50Z"},{"id":939616218,"node_id":"RA_kwDORZ9jAc44AWfa","name":"CliRelay_0.7.4_linux_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":24212982,"digest":"sha256:87af6cb959187999dc0b70428aa2a327eaf96d1a602a47215f2a797efee4b39c","download_count":3,"created_at":"2026-12-25T09:00:50Z","updated_at":"2026-12-25T09:01:03Z"},{"id":939616045,"node_id":"RA_kwDORZ9jAc44AWct","name":"CliRelay_0.7.4_linux_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":22029590,"digest":"sha256:bcbcb3a2ec09be5c48295832de68e97b81fbfe0138cbb977bff0fc66d35829a0","download_count":1,"created_at":"2026-12-25T09:00:47Z","updated_at":"2026-12-25T09:00:49Z"},{"id":939616049,"node_id":"RA_kwDORZ9jAc44AWcx","name":"CliRelay_0.7.4_windows_amd64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":24712611,"digest":"sha256:9bbb1d515d90e7672a58b1263c303fd4fc6098ca9ad62ea1fd76f3aa707366c3","download_count":2,"created_at":"2026-12-25T09:00:48Z","updated_at":"2026-12-25T09:00:49Z"},{"id":939616197,"node_id":"RA_kwDORZ9jAc44AWfF","name":"CliRelay_0.7.4_windows_arm64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":22177565,"digest":"sha256:046929be7f1d46c5ee287b15f9166ab7c04657a3f88d2563041b4cf100506a0b","download_count":1,"created_at":"2026-12-25T09:00:49Z","updated_at":"2026-12-25T09:00:51Z"}],"body":"# v0.7.4 - Text-Only Virtual Model Members\n\n> 1 pull request since v0.7.3. This is a backend release and works with **codeProxy v0.8.0** and later. Use it with **codeProxy v0.8.5** if you set the new option.\n\n## Highlights\n\n### 1. A Virtual Model Can Include Members That Only Handle Plain Text\n* Set `text-only: true` on a virtual model member, and it only receives plain text requests that are not streamed and use no tools. Every other request skips it and goes to the remaining members. Thanks to @mlaccetti (#1376, #1394).\n* The option is off by default. Members without it are routed exactly as before.\n* The route trace shows why a member was skipped.\n\n## Detailed Changes\n\n### Backend CliRelay\n- **feat(routing)**: allow text-only virtual model members (#1376, #1394)\n\n## Upgrade Notes\n\n* No migration and no config change is needed.\n* The option is set in the routing config. See `config.example.yaml` for an example.\n* The check is strict on purpose. Streaming, token counting, tools, images or files, stored conversations and sampling settings other than the defaults all keep a request away from a text-only member. Keep at least one member without the option, or such requests have nowhere to go.\n* **Panels before codeProxy v0.8.5 drop the option when they save a virtual model.** Update the panel before you use it.\n\n<details>\n<summary>中文说明（点击展开）</summary>\n\n# v0.7.4 - 虚拟模型支持只接纯文本的成员\n\n> 自 v0.7.3 以来共 1 个 PR。这是后端版本，可搭配 **codeProxy v0.8.0** 及以上使用。要用新选项，请搭配 **codeProxy v0.8.5**。\n\n## 核心更新\n\n### 1. 虚拟模型里可以放只处理纯文本的成员\n* 给虚拟模型成员设置 `text-only: true` 后，只有非流式、不带工具的纯文本请求才会派给它，其他请求会跳过它，交给剩下的成员。感谢 @mlaccetti（#1376、#1394）。\n* 这个选项默认关闭，没设置的成员和以前完全一样。\n* 路由追踪里能看到成员被跳过的原因。\n\n## 详细变更\n\n### 后端 CliRelay\n- **feat(routing)**：虚拟模型支持只接纯文本的成员（#1376、#1394）\n\n## 升级说明\n\n* 不需要迁移，也不用改配置。\n* 这个选项写在路由配置里，示例见 `config.example.yaml`。\n* 判断有意做得很严：流式、计算 token、工具、图片或文件、引用已存的会话、改过的采样参数，都不会派给这类成员。至少留一个没设置这个选项的成员，否则这些请求没有可用的成员。\n* **codeProxy v0.8.5 之前的面板保存虚拟模型时会丢掉这个选项。** 使用前请先更新面板。\n\n</details>\n","mentions_count":1}
