@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 600,
       "digest": "sha256:c4fc443cdf2bf7679952ec0932f71f81f5bd331f9cfd27bed3d15f0e13d4a2b9",
-      "download_count": 5,
+      "download_count": 9,
       "created_at": "2026-12-25T09:00:50Z",
       "updated_at": "2026-12-25T09:00:51Z",
       "browser_download_url": "https://github.com/kittors/CliRelay/releases/download/v0.7.4/checksums.txt"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 24212982,
       "digest": "sha256:87af6cb959187999dc0b70428aa2a327eaf96d1a602a47215f2a797efee4b39c",
-      "download_count": 3,
+      "download_count": 6,
       "created_at": "2026-12-25T09:00:50Z",
       "updated_at": "2026-12-25T09:01:03Z",
       "browser_download_url": "https://github.com/kittors/CliRelay/releases/download/v0.7.4/CliRelay_0.7.4_linux_amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 22029590,
       "digest": "sha256:bcbcb3a2ec09be5c48295832de68e97b81fbfe0138cbb977bff0fc66d35829a0",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-25T09:00:47Z",
       "updated_at": "2026-12-25T09:00:49Z",
       "browser_download_url": "https://github.com/kittors/CliRelay/releases/download/v0.7.4/CliRelay_0.7.4_linux_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 24712611,
       "digest": "sha256:9bbb1d515d90e7672a58b1263c303fd4fc6098ca9ad62ea1fd76f3aa707366c3",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-25T09:00:48Z",
       "updated_at": "2026-12-25T09:00:49Z",
       "browser_download_url": "https://github.com/kittors/CliRelay/releases/download/v0.7.4/CliRelay_0.7.4_windows_amd64.zip"
