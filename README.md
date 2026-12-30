@@ -14,15 +14,15 @@ x install CliRelay
 
 ## Code insight
 
-Total: **619,254** lines of code across **3208** files in the top 5 languages.
+Total: **632,041** lines of code across **3255** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 605,611 | 66,504 | 62,370 | 3135 |
-| Json | 5,173 | 0 | 1 | 36 |
-| Sh | 3,572 | 755 | 351 | 23 |
-| TypeScript | 2,427 | 58 | 87 | 10 |
-| Python | 1,916 | 26 | 281 | 4 |
+| Go | 618,033 | 67,725 | 63,173 | 3182 |
+| Json | 5,311 | 0 | 1 | 36 |
+| Sh | 3,577 | 757 | 352 | 23 |
+| TypeScript | 2,648 | 66 | 92 | 10 |
+| Python | 1,916 | 28 | 281 | 4 |
 
 ## Source
 
@@ -32,40 +32,40 @@ Total: **619,254** lines of code across **3208** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.7.11` (2026-12-29)
+- **Latest**: `v0.7.13` (2026-12-29)
 - **Last commit**: 2026-12-29
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 1,084 · **Forks**: 144 · **Open issues**: 143 · **Contributors**: 117
+- **Stars**: 1,086 · **Forks**: 144 · **Open issues**: 143 · **Contributors**: 117
 
 ## Totals (cumulative)
 
-- **Releases**: 73 · **Merged PRs**: 1201 · **Open PRs**: 3 · **Closed issues**: 142 · **Open issues**: 1 · **Commits**: 4542
+- **Releases**: 75 · **Merged PRs**: 1219 · **Open PRs**: 2 · **Closed issues**: 142 · **Open issues**: 1 · **Commits**: 4572
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 12 | 80 | 3 | 8 | 0 | 109 |
-| last60d | 2026-10-30 | 18 | 202 | 3 | 14 | 0 | 242 |
-| 90d | 2026-09-30 | 22 | 273 | 3 | 25 | 0 | 382 |
-| last180d | 2026-07-02 | 55 | 804 | 3 | 61 | 1 | 932 |
-| 360d | 2026-01-03 | 73 | 1201 | 3 | 142 | 1 | 1948 |
-| last720d | 2025-01-08 | 73 | 1201 | 3 | 142 | 1 | 4542 |
+| 30d | 2026-11-30 | 14 | 96 | 2 | 7 | 0 | 124 |
+| last60d | 2026-10-31 | 20 | 211 | 2 | 14 | 0 | 257 |
+| 90d | 2026-10-01 | 23 | 290 | 2 | 25 | 0 | 397 |
+| last180d | 2026-07-03 | 57 | 817 | 2 | 61 | 1 | 947 |
+| 360d | 2026-01-04 | 75 | 1219 | 2 | 142 | 1 | 1963 |
+| last720d | 2025-01-09 | 75 | 1219 | 2 | 142 | 1 | 4572 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/kittors/CliRelay/releases/download/v0.7.11/checksums.txt) | 606 B | `other` |
-| [CliRelay_0.7.11_darwin_amd64.tar.gz](https://github.com/kittors/CliRelay/releases/download/v0.7.11/CliRelay_0.7.11_darwin_amd64.tar.gz) | 24.1 MiB | `native/darwin/x64` |
-| [CliRelay_0.7.11_darwin_arm64.tar.gz](https://github.com/kittors/CliRelay/releases/download/v0.7.11/CliRelay_0.7.11_darwin_arm64.tar.gz) | 22.5 MiB | `native/darwin/arm64` |
-| [CliRelay_0.7.11_linux_amd64.tar.gz](https://github.com/kittors/CliRelay/releases/download/v0.7.11/CliRelay_0.7.11_linux_amd64.tar.gz) | 23.4 MiB | `native/linux/x64` |
-| [CliRelay_0.7.11_linux_arm64.tar.gz](https://github.com/kittors/CliRelay/releases/download/v0.7.11/CliRelay_0.7.11_linux_arm64.tar.gz) | 21.2 MiB | `native/linux/arm64` |
-| [CliRelay_0.7.11_windows_amd64.zip](https://github.com/kittors/CliRelay/releases/download/v0.7.11/CliRelay_0.7.11_windows_amd64.zip) | 23.8 MiB | `native/win/x64` |
-| [CliRelay_0.7.11_windows_arm64.zip](https://github.com/kittors/CliRelay/releases/download/v0.7.11/CliRelay_0.7.11_windows_arm64.zip) | 21.4 MiB | `native/win/arm64` |
+| [checksums.txt](https://github.com/kittors/CliRelay/releases/download/v0.7.13/checksums.txt) | 606 B | `other` |
+| [CliRelay_0.7.13_darwin_amd64.tar.gz](https://github.com/kittors/CliRelay/releases/download/v0.7.13/CliRelay_0.7.13_darwin_amd64.tar.gz) | 24.2 MiB | `native/darwin/x64` |
+| [CliRelay_0.7.13_darwin_arm64.tar.gz](https://github.com/kittors/CliRelay/releases/download/v0.7.13/CliRelay_0.7.13_darwin_arm64.tar.gz) | 22.6 MiB | `native/darwin/arm64` |
+| [CliRelay_0.7.13_linux_amd64.tar.gz](https://github.com/kittors/CliRelay/releases/download/v0.7.13/CliRelay_0.7.13_linux_amd64.tar.gz) | 23.5 MiB | `native/linux/x64` |
+| [CliRelay_0.7.13_linux_arm64.tar.gz](https://github.com/kittors/CliRelay/releases/download/v0.7.13/CliRelay_0.7.13_linux_arm64.tar.gz) | 21.4 MiB | `native/linux/arm64` |
+| [CliRelay_0.7.13_windows_amd64.zip](https://github.com/kittors/CliRelay/releases/download/v0.7.13/CliRelay_0.7.13_windows_amd64.zip) | 24.0 MiB | `native/win/x64` |
+| [CliRelay_0.7.13_windows_arm64.zip](https://github.com/kittors/CliRelay/releases/download/v0.7.13/CliRelay_0.7.13_windows_arm64.zip) | 21.5 MiB | `native/win/arm64` |
 
 ## Improve this data
 
@@ -76,4 +76,4 @@ Install metadata for CliRelay lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:31:21Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:57:10Z._
