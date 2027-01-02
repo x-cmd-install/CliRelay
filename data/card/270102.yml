@@ -1,0 +1,167 @@
+about:
+  description: "Self-hosted AI gateway for coding CLIs — one OpenAI/Claude/Gemini/Codex-compatible endpoint, with a multi-tenant web console, request logs, and spend quotas. Docs: https://kittors.github.io/CliRelay/"
+  license: MIT
+  homepage: https://kittors.github.io/CliRelay/
+  head: f74dd4d
+  archived: false
+  latestVersion: "v0.7.17"
+  latestRelease: "v0.7.17"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T06:53:34Z
+timeline:
+  created: 2026-02-27
+  lastCommit: 2027-01-01
+  lastVersion: 2027-01-01
+  lastRelease: 2027-01-01
+  lastPrerelease: 
+popularity:
+  star: 1089
+  watcher: 4
+  fork: 144
+  release: 79
+  contributor: 117
+  pullRequest: 1322
+  issue: 143
+language:
+  Go: 23752083
+  TypeScript: 217408
+  Shell: 186016
+  Python: 83065
+  Vue: 19540
+  CSS: 14428
+  Dockerfile: 6543
+  PowerShell: 2000
+totalBytes: 24281083
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 18
+    mergedPR: 102
+    openPR: 2
+    closedIssue: 7
+    openIssue: 0
+    commit: 148
+  last60d:
+    since: 2026-11-03
+    release: 24
+    mergedPR: 220
+    openPR: 2
+    closedIssue: 14
+    openIssue: 0
+    commit: 281
+  last90d:
+    since: 2026-10-04
+    release: 27
+    mergedPR: 302
+    openPR: 2
+    closedIssue: 23
+    openIssue: 0
+    commit: 421
+  last180d:
+    since: 2026-07-06
+    release: 61
+    mergedPR: 793
+    openPR: 2
+    closedIssue: 59
+    openIssue: 1
+    commit: 971
+  last360d:
+    since: 2026-01-07
+    release: 79
+    mergedPR: 1235
+    openPR: 2
+    closedIssue: 142
+    openIssue: 1
+    commit: 1987
+  last720d:
+    since: 2025-01-12
+    release: 79
+    mergedPR: 1235
+    openPR: 2
+    closedIssue: 142
+    openIssue: 1
+    commit: 4621
+total:
+  release: 79
+  mergedPR: 1235
+  openPR: 2
+  closedIssue: 142
+  openIssue: 1
+  commit: 4621
+---
+path: /home/runner/.x-repo/github.com/kittors/CliRelay
+collectedAt: 2027-01-02T06:53:44Z
+loc:
+  Go:
+    code: 629963
+    comments: 69135
+    blanks: 64159
+    files: 3266
+  Json:
+    code: 5619
+    comments: 0
+    blanks: 1
+    files: 36
+  Sh:
+    code: 3577
+    comments: 757
+    blanks: 352
+    files: 23
+  TypeScript:
+    code: 3186
+    comments: 80
+    blanks: 107
+    files: 11
+  Python:
+    code: 1916
+    comments: 28
+    blanks: 281
+    files: 4
+  Yaml:
+    code: 310
+    comments: 703
+    blanks: 83
+    files: 6
+  Bash:
+    code: 99
+    comments: 35
+    blanks: 15
+    files: 1
+  Dockerfile:
+    code: 98
+    comments: 22
+    blanks: 31
+    files: 2
+  PowerShell:
+    code: 35
+    comments: 9
+    blanks: 9
+    files: 1
+  Svg:
+    code: 12
+    comments: 0
+    blanks: 0
+    files: 2
+  Bitbake:
+    code: 2
+    comments: 4
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 5383
+    blanks: 2486
+    files: 74
+  Text:
+    code: 0
+    comments: 5062
+    blanks: 1
+    files: 2
+total:
+  code: 645530
+  comments: 81279
+  blanks: 67553
+  files: 3429
+---
+
+---
